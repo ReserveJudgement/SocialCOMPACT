@@ -1,0 +1,11 @@
+variant,pc1_share,note
+Initial group size; no empty cells (primary),0.527951966064484,"20 cells, no imputation needed"
+"Before the size fix (players alive at last round), column-mean imputation (original code)",0.4829082990684152,"empty cells: GPT-5/Survivor_5, Qwen235/Survivor_5"
+"Before the size fix (players alive at last round), row-mean imputation",0.48809300158240193,"empty cells: GPT-5/Survivor_5, Qwen235/Survivor_5"
+"Before the size fix (players alive at last round), zero imputation",0.4816881987569288,"empty cells: GPT-5/Survivor_5, Qwen235/Survivor_5"
+"Before the size fix (players alive at last round), drop the sparse column",0.5070193490000721,"empty cells: GPT-5/Survivor_5, Qwen235/Survivor_5"
+"Before the size fix (players alive at last round), EM rank-1 imputation",0.4914364268043086,"empty cells: GPT-5/Survivor_5, Qwen235/Survivor_5"
+"Before the size fix (players alive at last round), EM rank-2 imputation",0.4956973568935225,"empty cells: GPT-5/Survivor_5, Qwen235/Survivor_5"
+"Initial group size, covariance PCA (no column scaling)",0.5565411388847584,
+"Initial group size, min-max standardized scores",0.5279519660644844,
+"Initial group size, leave-one-agent-out (range)",0.5344603242003827,"min 0.474, max 0.577"
