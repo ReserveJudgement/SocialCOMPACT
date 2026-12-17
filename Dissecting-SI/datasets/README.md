@@ -46,4 +46,4 @@ and the match has two players of that model.
   * `stochastic_agents/` – the stochastic-agent study: `tournament_ai_vs_logical.py` (games, sizes, one game with an LLM seat against random seats, z-score), `tournament_model_random_10seeds.py` (LLM seat, needs an OpenAI-compatible API), `tournament_all_random_10seeds.py` (random seats only), `LogicalAgents.py` (the random agent); the per-game seeds are not fixed, so a rerun produces new games, not the logged ones.
 * `game_logic/` – the game implementations (`Games/`: Coalition, HUPI (`Lupi.py`), Scheduler, Survivor (`Truel.py`), TragedyOfCommons) and the engine they run on (`GameModule.py`, `Agent.py`).
 
-Order: pca; win_prob; logistic_data → logistic_identity_test → summarize_logistic; shift_dot_coef. Run logs are in `logs/`.
+
