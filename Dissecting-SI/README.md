@@ -1,4 +1,4 @@
-# Dissection Social Intelligence using LLMs - Code and Data
+# Dissecting Social Intelligence using LLMs - Code and Data
 
 Note: raw game logs are **not** included in this respository as they are too large.
 
