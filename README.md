@@ -1,5 +1,11 @@
 # SocialCOMPACT
 
+## This repository
+The agentbeats folder pertains to the AgentX Agentbeats competition (see https://rdi.berkeley.edu/agentx-agentbeats). 
+The Dissecting-SI folder has the data and analysis from the study carried out on 8 LLM agents over the 5 games in the arena (offline experiment).
+Refer to the README files in the respective folders.
+
+
 ## Background
 AI agents are poised to take on roles in the real world, interacting with third parties, including other people and other agents, requiring them to navigate complex social situations. This creates a need for evaluating social intelligence. Social intelligence involves the ability to achieve objectives in mixed cooperative-competitive multi-agent environments of variable sizes and compositions, while communicating and interacting with other agents over time, possibly under uncertainty. 
 
@@ -55,5 +61,8 @@ Why these metrics?
 - The transparency metric reflects how well intentions are communicated (or obfuscated). Since communication is a crucial part of social interaction, this is an important measurement.
 - It isn't clear how prediction or transparency (or other social metrics) might lead to different outcomes. Experiments with LLM agents can shine new light on how elements such as "Theory of Mind" or clarity of intent relate to actual performance in social settings. 
 
-## This repository
-The Agent folder has the purple agent docker file and source code, the Arena folder has the corresponding green agent files. 
+## AgentX AgentBeats Competition Results
+
+<img width="1089" height="513" alt="Screenshot 2026-12-17 111155" src="https://github.com/user-attachments/assets/6e63aa44-6b23-4d80-af0b-a289ee5c0607" />
+
+
