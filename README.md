@@ -1,4 +1,3 @@
-# SocialCOMPACT
 
 ## This repository
 
